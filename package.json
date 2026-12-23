@@ -1,0 +1,13 @@
+{
+  "name": "sabir-hussain-portfolio",
+  "version": "2.0.0",
+  "description": "Professional SQA Engineer portfolio for Sabir Hussain with full working backend (Node.js & Vercel Serverless Functions).",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
